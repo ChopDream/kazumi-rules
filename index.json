@@ -5,9 +5,7 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "ChopDream",
-    "file": "rules/akianime.json",
-    "site": "https://www.akianime.cc/",
-    "status": "verified-playable"
+    "lastUpdate": 1796529093187
   },
   {
     "name": "MX动漫",
@@ -15,9 +13,7 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "ChopDream",
-    "file": "rules/mxdm.json",
-    "site": "https://www.dcc3.com/",
-    "status": "verified-hls"
+    "lastUpdate": 1796529093187
   },
   {
     "name": "番茄动漫",
@@ -25,9 +21,7 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "ChopDream",
-    "file": "rules/fqdm.json",
-    "site": "https://www.fqdm.cc/",
-    "status": "verified-search-chapter-hls"
+    "lastUpdate": 1796529093187
   },
   {
     "name": "风车动漫",
@@ -35,8 +29,6 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "ChopDream",
-    "file": "rules/fcdm.json",
-    "site": "https://fcdm.org.cn/",
-    "status": "verified-search-chapter-1080p-hls"
+    "lastUpdate": 1796529093187
   }
 ]
