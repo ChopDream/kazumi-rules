@@ -25,7 +25,7 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "ChopDream",
-    "file": "rules/番茄动漫.json",
+    "file": "rules/fqdm.json",
     "site": "https://www.fqdm.cc/",
     "status": "verified-search-chapter-hls"
   },
@@ -35,7 +35,7 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "ChopDream",
-    "file": "rules/风车动漫.json",
+    "file": "rules/fcdm.json",
     "site": "https://fcdm.org.cn/",
     "status": "verified-search-chapter-1080p-hls"
   }
