@@ -20,13 +20,23 @@
     "status": "verified-hls"
   },
   {
-    "name": "咕咕番",
-    "version": "1.5",
+    "name": "番茄动漫",
+    "version": "2.1",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "ChopDream",
-    "file": "rules/gugu3.json",
-    "site": "https://www.gugu3.com/",
-    "status": "search-ok-playback-needs-client"
+    "file": "rules/番茄动漫.json",
+    "site": "https://www.fqdm.cc/",
+    "status": "verified-search-chapter-hls"
+  },
+  {
+    "name": "风车动漫",
+    "version": "1.1",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "ChopDream",
+    "file": "rules/风车动漫.json",
+    "site": "https://fcdm.org.cn/",
+    "status": "verified-search-chapter-1080p-hls"
   }
 ]
